@@ -1,0 +1,16 @@
+{
+  "dataset_rows": 5000,
+  "feature_count": 94,
+  "baseline_logistic_regression": {
+    "accuracy": 0.996,
+    "precision": 0.9987546699875467,
+    "recall": 0.9962732919254659,
+    "f1_score": 0.9975124378109452
+  },
+  "pytorch_mlp": {
+    "accuracy": 0.994,
+    "precision": 0.9975093399750934,
+    "recall": 0.9950310559006211,
+    "f1_score": 0.996268656716418
+  }
+}
